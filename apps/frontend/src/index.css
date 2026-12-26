@@ -1,1 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
 @import "tailwindcss";
+
+@theme {
+    --color-espresso: #261b18;
+    --color-ivory: #f6f0e7;
+    --color-gold: #b08a55;
+    --color-terracotta: #a65f46;
+    --color-olive: #77765b;
+    --color-sand: #e5d9c8;
+
+    --font-editorial: "Comorant Garamond", serif;
+    --font-body: "DM Sans", sans-serif;
+
+}
+
+:root {
+    font-family: "DM Sans", sans-serif;
+    color: #261b18;
+    background-color: #f6f0e7;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+button, a {
+    cursor: pointer;
+}
