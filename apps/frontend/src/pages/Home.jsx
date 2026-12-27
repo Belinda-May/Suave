@@ -10,30 +10,6 @@ function App() {
         CONTEMPORARY AFRICAN FASHION . WORLDWIDE SHIPPING
        </div>
 
-       {/*Navigation */}
-        <header className="flex items-center justify-between border-b border-espresso/10 px-6 py-5 md:px-12">
-        <button className="md:hidden" aria-label="Open menu">
-          <Menu size={22} />
-        </button>
-
-        <nav className="hidden gap-8 text-xs uppercase tracking-widest md:flex">
-          <a href="#collections">Collections</a>
-          <a href="#about">Our story</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <a href="/" className="font-editorial text-4xl font-semibold tracking-[0.15em]">
-          SUAVE
-        </a>
-
-        <button className="flex items-center gap-2" aria-label="Shopping bag">
-          <ShoppingBag size={21} />
-          <span className="hidden text-xs uppercase tracking-widest md:inline">
-            Bag (0)
-          </span>
-        </button>
-      </header>
-
  {/* Hero section */}
       <section className="grid min-h-[650px] md:grid-cols-2">
 
