@@ -9,6 +9,7 @@ const products = [
     sizes: ["S", "M", "L", "XL"],
     stock: 12,
     featured: true,
+    newArrival: true,
   },
   {
     id: 2,
@@ -20,6 +21,7 @@ const products = [
     sizes: ["S", "M", "L"],
     stock: 8,
     featured: true,
+    newArrival: true,
   },
   {
     id: 3,
@@ -31,6 +33,7 @@ const products = [
     sizes: ["S", "M", "L", "XL"],
     stock: 15,
     featured: false,
+    newArrival: true,
   },
   {
     id: 4,
@@ -42,6 +45,7 @@ const products = [
     sizes: ["S", "M", "L"],
     stock: 6,
     featured: true,
+    newArrival: true,
   },
 ]
 
