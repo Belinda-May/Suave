@@ -4,6 +4,7 @@ import Collections from './pages/Collections'
 import Navbar from './components/Navbar'
 import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
+import Checkout from './pages/Checkout'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/collections" element={<Collections />} />
         <Route path="/products/:productId" element={<ProductDetails />} />
         <Route path="/cart" element={<Cart />} />
+        <Route path="/checkout" element={<Checkout />} />
       </Routes>
     </BrowserRouter>
   )
