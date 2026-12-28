@@ -1,0 +1,48 @@
+const products = [
+  {
+    id: 1,
+    name: "The Amani Dress",
+    category: "Dresses",
+    price: 8500,
+    description: "An elegant statement dress inspired by contemporary African style.",
+    image: "",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 12,
+    featured: true,
+  },
+  {
+    id: 2,
+    name: "The Zuri Set",
+    category: "Co-ord Sets",
+    price: 12000,
+    description: "A refined two-piece set designed for effortless sophistication.",
+    image: "",
+    sizes: ["S", "M", "L"],
+    stock: 8,
+    featured: true,
+  },
+  {
+    id: 3,
+    name: "The Nia Blouse",
+    category: "Tops",
+    price: 4500,
+    description: "A versatile blouse that brings understated elegance to everyday dressing.",
+    image: "",
+    sizes: ["S", "M", "L", "XL"],
+    stock: 15,
+    featured: false,
+  },
+  {
+    id: 4,
+    name: "The Malaika Maxi",
+    category: "Dresses",
+    price: 10500,
+    description: "A flowing maxi silhouette made for memorable occasions.",
+    image: "",
+    sizes: ["S", "M", "L"],
+    stock: 6,
+    featured: true,
+  },
+]
+
+export default products
