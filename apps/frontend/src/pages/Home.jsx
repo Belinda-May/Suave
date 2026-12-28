@@ -278,6 +278,48 @@ function Home() {
         </div>
 
       </section>
+
+
+      {/* Connect with SUAVE */}
+      <section className="bg-[#E5D9C8] px-8 py-24 text-center md:px-16">
+
+        <p className="mb-4 text-xs uppercase tracking-[0.3em] text-terracotta">
+          Let's connect
+        </p>
+
+        <h2 className="font-editorial text-5xl md:text-6xl">
+          Stay close to SUAVE.
+        </h2>
+
+        <p className="mx-auto mt-6 max-w-md text-sm leading-7 text-espresso/70">
+          Discover our latest pieces, follow our world of fashion
+          and get personal assistance whenever you need it.
+        </p>
+
+        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+
+          <a
+            href="https://instagram.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="bg-espresso px-9 py-4 text-xs uppercase tracking-[0.2em] text-ivory transition-colors hover:bg-terracotta"
+          >
+            Follow us on Instagram
+          </a>
+
+          <a
+            href="https://wa.me/"
+            target="_blank"
+            rel="noreferrer"
+            className="border border-espresso px-9 py-4 text-xs uppercase tracking-[0.2em] text-espresso transition-colors hover:bg-espresso hover:text-ivory"
+          >
+            Chat with us on WhatsApp
+          </a>
+
+        </div>
+
+      </section>
+
       {/* Footer */}
       <footer className="bg-espresso px-8 py-12 text-center text-ivory">
 
