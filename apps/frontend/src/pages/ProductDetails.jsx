@@ -1,8 +1,9 @@
 
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
-import products from '../data/products'
 import { ArrowLeft, ShoppingBag } from 'lucide-react'
+import products from '../data/products'
+import { useCart } from '../context/CartContext'
 
 function ProductDetails() {
   const { productId } = useParams()
@@ -13,6 +14,8 @@ function ProductDetails() {
 
   const [selectedSize, setSelectedSize] = useState('')
   const [quantity, setQuantity] = useState(1)
+
+  const { addToCart } = useCart()
 
   if (!product) {
     return (
@@ -136,6 +139,7 @@ function ProductDetails() {
               </p>
 
               <div className="flex w-fit items-center border border-sand">
+
                 <button
                   type="button"
                   onClick={() => setQuantity((current) => Math.max(1, current - 1))}
@@ -158,8 +162,8 @@ function ProductDetails() {
                 >
                   +
                 </button>
-              </div>
 
+              </div>
             </div>
 
             {/* Stock Information */}
@@ -169,14 +173,13 @@ function ProductDetails() {
                 : 'Currently out of stock'}
             </p>
 
-            {/* Add to Bag */}
+            {/* Add to Shopping Bag */}
             <button
               type="button"
               disabled={!selectedSize || product.stock < 1}
               onClick={() => {
-                alert(
-                  `${quantity} x ${product.name} (Size ${selectedSize}) selected. Shopping bag functionality is coming next!`
-                )
+                addToCart(product, selectedSize, quantity)
+                alert(`${product.name} has been added to your shopping bag!`)
               }}
               className="mt-8 flex w-full items-center justify-center gap-3 bg-espresso px-8 py-5 text-xs uppercase tracking-widest text-ivory transition hover:bg-terracotta disabled:cursor-not-allowed disabled:opacity-40"
             >
