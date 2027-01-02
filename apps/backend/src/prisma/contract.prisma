@@ -1,3 +1,4 @@
+
 // use prisma-8
 
 capabilities {
@@ -6,25 +7,34 @@ capabilities {
 }
 
 model Category {
-  id        Int      @id @default(autoincrement())
-  name      String   @unique
-  slug      String   @unique
-  createdAt DateTime @default(now())
-  products  Product[] 
+  id        Int       @id @default(autoincrement())
+  name      String    @unique
+  slug      String    @unique
+  createdAt DateTime  @default(now())
+  products  Product[]
 }
 
 model Product {
-  id          Int      @id @default(autoincrement())
+  id          Int           @id @default(autoincrement())
   name        String
-  slug        String   @unique
+  slug        String        @unique
   description String
   price       Decimal
-  stock       Int      @default(0)
-  isActive    Boolean  @default(true)
-  category    Category @relation(fields: [categoryId], references: [id])
+  stock       Int           @default(0)
+  isActive    Boolean       @default(true)
+  category    Category      @relation(fields: [categoryId], references: [id])
   categoryId  Int
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @onCreate(now()) @onUpdate(now())
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @onCreate(now()) @onUpdate(now())
+  images      ProductImage[]
 }
 
-
+model ProductImage {
+  id        Int      @id @default(autoincrement())
+  url       String
+  altText   String?
+  isPrimary Boolean  @default(false)
+  product   Product  @relation(fields: [productId], references: [id])
+  productId Int
+  createdAt DateTime @default(now())
+}
